@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NGO Website</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- 🔴 HEADER / NAVBAR -->
+        <header>
+            <nav class="navbar">
+                <div class="container">
+
+                    <div class="logo">
+                        <img height="80px" width="480px" src="image/logo.png"
+                            alt="NGO Logo">
+                        <!-- <h1>বাংলাদেশ কওমী ছাত্র পরিষদ</h1> -->
+                    </div>
+
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="#">হোম</a></li>
+                        <li><a href="/about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="/program.html">প্রোগ্রামসমূহ</a></li>
+                        <li><a href="#">প্রকল্পসমূহ</a></li>
+                        <li><a href="/blog.html">ব্লগ</a></li>
+                        <li><a href="#">টিম</a></li>
+                        <li><a href="/contuct.html">যোগাযোগ</a></li>
+                    </ul>
+
+                    <div class="nav_right_button">
+                        <a href="#" class="join-btn">যোগ দিন</a>
+                    </div>
+
+                    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+                </div>
+            </nav>
+        </header>
+
+        <!-- 🏠 HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+
+                <!-- <p>Empowering communities through education, health, and social
+                    impact.</p> -->
+
+                <div class="hero-buttons">
+                    <a href="#" class="btn join">যোগ দিন</a>
+                    <a href="#" class="btn donate">অনুদান দিন</a>
+                </div>
+            </div>
+        </section>
+        <!-- 
+        📌 ABOUT SECTION (separate block) -->
+        <!-- <section class="about-preview">
+            <div class="container">
+                <h2>About Us</h2>
+                <p class="about-text">
+                    We are a social development organization working for
+                    education, health and poverty reduction.
+                </p>
+                <button class="read-more">Read More</button>
+            </div>
+        </section> -->
+
+        <!-- About Section -->
+        <section class="about-section">
+
+            <!-- Section Heading -->
+            <div class="section-title">
+                <h1>আমাদের সম্পর্কে</h1>
+                <p>আমাদের লক্ষ্য ও সামাজিক কার্যক্রম সম্পর্কে জানুন</p>
+            </div>
+
+            <div class="container">
+
+                <!-- Left Image -->
+                <div class="about-image">
+                    <img src="image/blog1.jpg" alt="About NGO">
+                </div>
+
+                <!-- Right Content -->
+                <div class="about-content">
+
+                    <span class="about-subtitle">আমরা কারা</span>
+
+                    <h2>মানুষের পাশে থেকে গড়ে তুলছি সুন্দর ভবিষ্যৎ</h2>
+
+                    <p>
+                        আমরা একটি অলাভজনক সামাজিক উন্নয়ন সংস্থা,
+                        যা শিক্ষা, স্বাস্থ্যসেবা, দারিদ্র্য বিমোচন এবং
+                        কমিউনিটি সহায়তায় কাজ করে।
+                        আমাদের লক্ষ্য হলো টেকসই উন্নয়ন কার্যক্রমের মাধ্যমে
+                        মানুষের জীবনে ইতিবাচক পরিবর্তন আনা।
+                    </p>
+
+                    <div class="about-boxes">
+
+                        <div class="box">
+                            <h3>৫০০+</h3>
+                            <p>শিশুকে সহায়তা</p>
+                        </div>
+
+                        <div class="box">
+                            <h3>১২০+</h3>
+                            <p>স্বেচ্ছাসেবক সদস্য</p>
+                        </div>
+
+                    </div>
+
+                    <button class="about-btn">আরও পড়ুন</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="activities">
+            <div class="container">
+                <h2 class="section-title">আমাদের কার্যক্রম</h2>
+
+                <div class="activity-grid">
+
+                    <!-- Card 1 -->
+                    <div class="activity-card">
+                        <img src="image/activities1.jpg"
+                            alt="Education Icon">
+                        <h3>শিক্ষা কার্যক্রম</h3>
+                        <p>
+                            সুবিধাবঞ্চিত শিশুদের জন্য আমরা বিনামূল্যে
+                            শিক্ষা সহায়তা প্রদান করি।
+                        </p>
+                        <a href="#" class="btn">সব দেখুন</a>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="activity-card">
+                        <img src="image/activities2.jpg"
+                            alt="Health Icon">
+                        <h3>স্বাস্থ্য সহায়তা</h3>
+                        <p>
+                            গ্রামীণ এলাকায় বিনামূল্যে চিকিৎসা ক্যাম্প
+                            ও স্বাস্থ্য সচেতনতা কার্যক্রম পরিচালনা করি।
+                        </p>
+                        <a href="#" class="btn">সব দেখুন</a>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="activity-card">
+                        <img src="image/activities1.jpg"
+                            alt="Food Icon">
+                        <h3>খাদ্য বিতরণ</h3>
+                        <p>
+                            দরিদ্র ও দুর্যোগে ক্ষতিগ্রস্ত মানুষের মাঝে
+                            আমরা খাদ্য বিতরণ করি।
+                        </p>
+                        <a href="#" class="btn">সব দেখুন</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="projects">
+            <div class="container">
+                <h2 class="section-title">বিশেষ কার্যক্রম</h2>
+
+                <div class="project-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <img src="image/projects1.jpg"
+                            alt="Project Image">
+
+                        <div class="project-content">
+
+                            <span class="status running">চলমান</span>
+
+                            <h3>বিশুদ্ধ পানি প্রকল্প</h3>
+
+                            <p>
+                                বাংলাদেশের গ্রামীণ অঞ্চলে নিরাপদ
+                                সুপেয় পানি পৌঁছে দেওয়ার কার্যক্রম।
+                            </p>
+
+                            <a href="#" class="btn">বিস্তারিত দেখুন</a>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <img src="image/projects2.jpg"
+                            alt="Project Image">
+
+                        <div class="project-content">
+
+                            <span class="status featured">বিশেষ</span>
+
+                            <h3>সবার জন্য শিক্ষা</h3>
+
+                            <p>
+                                দরিদ্র শিশুদের মানসম্মত শিক্ষা ও
+                                প্রয়োজনীয় শিক্ষা উপকরণ প্রদানে সহায়তা।
+                            </p>
+
+                            <a href="#" class="btn">বিস্তারিত দেখুন</a>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <img src="image/projects1.jpg"
+                            alt="Project Image">
+
+                        <div class="project-content">
+
+                            <span class="status running">চলমান</span>
+
+                            <h3>খাদ্য সহায়তা কার্যক্রম</h3>
+
+                            <p>
+                                দুর্যোগে ক্ষতিগ্রস্ত পরিবারগুলোর মাঝে
+                                খাদ্য সামগ্রী বিতরণ করা হয়।
+                            </p>
+
+                            <a href="#" class="btn">বিস্তারিত দেখুন</a>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-grid-section">
+            <div class="container">
+
+                <h2 class="section-title">সর্বশেষ সংবাদ ও ব্লগ</h2>
+
+                <div class="blog-grid-2col">
+
+                    <!-- LEFT SIDE -->
+                    <div class="blog-column">
+
+                        <div class="blog-item">
+                            <img src="image/blog1.jpg">
+
+                            <div class="blog-info">
+
+                                <span class="date">২০ এপ্রিল, ২০২৬</span>
+
+                                <h3>মেডিকেল ক্যাম্প সম্পন্ন</h3>
+
+                                <p>
+                                    গ্রামীণ মানুষের জন্য বিনামূল্যে
+                                    স্বাস্থ্যসেবা প্রদান করা হয়েছে।
+                                </p>
+
+                                <a href="#">আরও পড়ুন →</a>
+
+                            </div>
+                        </div>
+
+                        <div class="blog-item">
+                            <img src="image/blog2.jpg">
+
+                            <div class="blog-info">
+
+                                <span class="date">১৫ এপ্রিল, ২০২৬</span>
+
+                                <h3>শিক্ষা কার্যক্রম সম্প্রসারণ</h3>
+
+                                <p>
+                                    আমাদের প্রকল্পে নতুন গ্রাম যুক্ত করা হয়েছে।
+                                </p>
+
+                                <a href="#">আরও পড়ুন →</a>
+
+                            </div>
+                        </div>
+
+                        <div class="blog-item">
+                            <img src="image/blog3jpg">
+
+                            <div class="blog-info">
+
+                                <span class="date">১০ এপ্রিল, ২০২৬</span>
+
+                                <h3>খাদ্য সহায়তা কার্যক্রম</h3>
+
+                                <p>
+                                    বন্যায় ক্ষতিগ্রস্ত পরিবারগুলোর পাশে দাঁড়ানো
+                                    হয়েছে।
+                                </p>
+
+                                <a href="#">আরও পড়ুন →</a>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="blog-column">
+
+                        <div class="blog-item">
+                            <img src="image/blog1.jpg">
+
+                            <div class="blog-info">
+
+                                <span class="date">০৮ এপ্রিল, ২০২৬</span>
+
+                                <h3>বিশুদ্ধ পানি প্রকল্প</h3>
+
+                                <p>
+                                    নিরাপদ সুপেয় পানির নতুন উদ্যোগ শুরু হয়েছে।
+                                </p>
+
+                                <a href="#">আরও পড়ুন →</a>
+
+                            </div>
+                        </div>
+
+                        <div class="blog-item">
+                            <img src="image/blog2.jpg">
+
+                            <div class="blog-info">
+
+                                <span class="date">০৫ এপ্রিল, ২০২৬</span>
+
+                                <h3>স্বেচ্ছাসেবক প্রশিক্ষণ</h3>
+
+                                <p>
+                                    মাঠ পর্যায়ের কাজের জন্য নতুন সদস্যদের
+                                    প্রশিক্ষণ দেওয়া হয়েছে।
+                                </p>
+
+                                <a href="#">আরও পড়ুন →</a>
+
+                            </div>
+                        </div>
+
+                        <div class="blog-item">
+                            <img src="image/blog1.jpg">
+
+                            <div class="blog-info">
+
+                                <span class="date">০১ এপ্রিল, ২০২৬</span>
+
+                                <h3>শীতবস্ত্র বিতরণ</h3>
+
+                                <p>
+                                    শীতপ্রবণ এলাকায় কম্বল ও শীতবস্ত্র বিতরণ করা
+                                    হয়েছে।
+                                </p>
+
+                                <a href="#">আরও পড়ুন →</a>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="team">
+            <div class="container">
+
+                <h2 class="section-title">আমাদের নেতৃত্ব টিম</h2>
+
+                <div class="team-grid">
+
+                    <!-- Member 1 -->
+                    <div class="team-card">
+
+                        <div class="img-box">
+                            <img src="image/ledership.jpg"
+                                alt="Team Member">
+                        </div>
+
+                        <h3>আব্দুল করিম</h3>
+
+                        <p>প্রতিষ্ঠাতা ও পরিচালক</p>
+
+                    </div>
+
+                    <!-- Member 2 -->
+                    <div class="team-card">
+
+                        <div class="img-box">
+                            <img src="image/ledership.jpg"
+                                alt="Team Member">
+                        </div>
+
+                        <h3>শাহিনা আক্তার</h3>
+
+                        <p>প্রোগ্রাম ম্যানেজার</p>
+
+                    </div>
+
+                    <!-- Member 3 -->
+                    <div class="team-card">
+
+                        <div class="img-box">
+                            <img src="image/ledership.jpg"
+                                alt="Team Member">
+                        </div>
+
+                        <h3>মেহেদী হাসান</h3>
+
+                        <p>ফিল্ড সমন্বয়কারী</p>
+
+                    </div>
+
+                    <!-- Member 4 -->
+                    <div class="team-card">
+
+                        <div class="img-box">
+                            <img src="image/ledership.jpg"
+                                alt="Team Member">
+                        </div>
+
+                        <h3>নুসরাত জাহান</h3>
+
+                        <p>স্বাস্থ্য কর্মকর্তা</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="container">
+
+                <div class="cta-content">
+
+                    <h2>পরিবর্তনের এই যাত্রায় আমাদের সঙ্গে যুক্ত হোন</h2>
+
+                    <p>
+                        একসাথে আমরা সুবিধাবঞ্চিত মানুষের জন্য
+                        শিক্ষা, স্বাস্থ্যসেবা ও নতুন আশার আলো পৌঁছে দিতে পারি।
+                        আপনার ছোট একটি উদ্যোগ বদলে দিতে পারে অনেক মানুষের জীবন।
+                    </p>
+
+                    <div class="cta-buttons">
+
+                        <a href="#" class="btn volunteer">
+                            স্বেচ্ছাসেবক হোন
+                        </a>
+
+                        <a href="#" class="btn donate">
+                            অনুদান দিন
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="info-section">
+
+            <div class="info-container">
+
+                <a href="#" class="info-card card1">
+                    <h2>পরিচিতি</h2>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="#" class="info-card card2">
+                    <h2>সংবিধান</h2>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="#" class="info-card card3">
+                    <h2>কার্য্যবিধি</h2>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a href="#" class="info-card card4">
+                    <h2>লাইব্রেরি</h2>
+                    <span class="arrow">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+
+                <div class="contact-header">
+
+                    <h2>যোগাযোগ করুন</h2>
+
+                    <p>
+                        আমরা আপনার মতামত জানতে আগ্রহী।
+                        যেকোনো সময় আমাদের সাথে যোগাযোগ করুন।
+                    </p>
+
+                </div>
+
+                <div class="contact-grid">
+
+                    <!-- Contact Form -->
+                    <div class="contact-form">
+
+                        <h3>বার্তা পাঠান</h3>
+
+                        <form>
+
+                            <input type="text"
+                                placeholder="আপনার নাম"
+                                required>
+
+                            <input type="email"
+                                placeholder="আপনার ইমেইল"
+                                required>
+
+                            <input type="text"
+                                placeholder="বিষয়">
+
+                            <textarea rows="5"
+                                placeholder="আপনার বার্তা">
+                    </textarea>
+
+                            <button type="submit">
+                                বার্তা পাঠান
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+
+                        <div class="info-left">
+
+                            <h3>যোগাযোগের তথ্য</h3>
+
+                            <p>📍 ঢাকা, বাংলাদেশ</p>
+
+                            <p>📞 +৮৮০ ১২৩ ৪৫৬ ৭৮৯</p>
+
+                            <p>📧 info@ngo.org</p>
+
+                            <div class="info-box">
+
+                                <h4>অফিস সময়সূচি</h4>
+
+                                <p>শনি - বৃহস্পতিবার: সকাল ৯টা - সন্ধ্যা ৬টা</p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Map Right Side -->
+                        <div class="map">
+
+                            <iframe
+                                src="https://maps.google.com/maps?q=dhaka&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                                frameborder="0"
+                                allowfullscreen>
+                            </iframe>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+
+                <div class="footer-grid">
+
+                    <!-- About / Info -->
+                    <div class="footer-box">
+
+                        <h3>আমাদের সম্পর্কে</h3>
+
+                        <p>
+                            আমরা একটি অলাভজনক সংস্থা,
+                            যা শিক্ষা, স্বাস্থ্যসেবা এবং সামাজিক উন্নয়নের
+                            মাধ্যমে
+                            গ্রামীণ মানুষের জীবনমান উন্নয়নে কাজ করে।
+                        </p>
+
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-box">
+
+                        <h3>দ্রুত লিংক</h3>
+
+                        <ul>
+                            <li><a href="#">হোম</a></li>
+                            <li><a href="#">আমাদের সম্পর্কে</a></li>
+                            <li><a href="#">প্রোগ্রামসমূহ</a></li>
+                            <li><a href="#">প্রকল্পসমূহ</a></li>
+                            <li><a href="#">যোগাযোগ</a></li>
+                        </ul>
+
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-box">
+
+                        <h3>যোগাযোগের তথ্য</h3>
+
+                        <p>📍 ঢাকা, বাংলাদেশ</p>
+
+                        <p>📞 +৮৮০ ১২৩ ৪৫৬ ৭৮৯</p>
+
+                        <p>📧 info@ngo.org</p>
+
+                        <div class="social-icons">
+                            <a href="#">ফেসবুক</a>
+                            <a href="#">টুইটার</a>
+                            <a href="#">ইউটিউব</a>
+                        </div>
+
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="footer-box">
+
+                        <h3>নিউজলেটার</h3>
+
+                        <p>সর্বশেষ আপডেট পেতে সাবস্ক্রাইব করুন</p>
+
+                        <form>
+
+                            <input type="email"
+                                placeholder="আপনার ইমেইল">
+
+                            <button type="submit">
+                                সাবস্ক্রাইব
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+
+                    <p>
+                        © ২০২৬ NGO Website. সর্বস্বত্ব সংরক্ষিত।
+                    </p>
+
+                </div>
+
+            </div>
+        </footer>
+
+        <script>
+function toggleMenu(){
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+    </body>
+</html>
